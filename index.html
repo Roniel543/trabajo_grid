@@ -4,24 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Meta Tags -->
   <meta name="description" content="Trabajo de Roniel Chambilla Del Carpio Sunnyside is a full-service creative agency specializing in helping brands grow fast. We create compelling visuals and marketing strategies for your business.">
   <meta name="keywords" content="creative agency, branding, marketing, graphic design, photography, web design, digital marketing">
   <meta name="author" content="Roniel Chambilla Del Carpio">
   <meta name="robots" content="index, follow">
   
-  <!-- Theme Color -->
   <meta name="theme-color" content="#3EBFFF">
   <meta name="msapplication-TileColor" content="#3EBFFF">
   
-  <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sunnyside-agency.com/">
   <meta property="og:title" content="Sunnyside Agency - Creative Marketing Solutions">
   <meta property="og:description" content="Transform your brand with our full-service creative agency. We specialize in compelling visuals and marketing strategies that help brands grow fast.">
   <meta property="og:image" content="./images/desktop/image-header.jpg">
   
-  <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://sunnyside-agency.com/">
   <meta property="twitter:title" content="Sunnyside Agency - Creative Marketing Solutions">
@@ -185,13 +181,19 @@
     </section>
   </div>
   
-  
-  
-  
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      //Referencias a los id de los elementos del icon de hamburguer y al header nav
+        const menuIcon = document.querySelector('.menu-icon');
+        const headerNav = document.querySelector('.header-nav');
+        
+        menuIcon.addEventListener('click', function(e) {
+          e.preventDefault();
+            headerNav.classList.toggle('active');
+        });
 
-
-
-
+    });
+  </script>
 
 </body>
 </html>

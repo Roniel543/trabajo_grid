@@ -44,7 +44,7 @@ a.nav-links{
     margin: auto;
     width: 40px;
     height: 40px;
-    margin-top: 130px;
+    margin-top: 90px;
 }
 a.btn{
     background-color: white;
@@ -229,6 +229,7 @@ p{
     }
     .menu-icon{
         display: block;
+        cursor: pointer;
     }
     .header{
         background-size: cover;
@@ -298,5 +299,21 @@ p{
     .footer-grid-item img{
         width: 100%;
         height: 100%;
+    }
+    .arrow-down{
+        margin: 10px auto
+
+    }
+
+    .header-nav.active{
+        display: flex;
+        position: absolute;
+        background-color: red;
+        color: black;
+        top: 70px;
+        right: 20px;
+        border-radius: 20px;
+        flex-direction: column;
+        padding: 20px;
     }
 }  
